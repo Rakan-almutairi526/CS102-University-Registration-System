@@ -1,0 +1,15 @@
+-Student-
+Role, Id, Name, phone, address, major, AdvisorId, completed courses
+Student,S001,Rakan,0500000001,Riyadh,Software Engineering,0001,CS101|MATH101
+Student,S002,Ahmed,0500000002,Jeddah,Computer Science,0001,CS101
+Student,S003,Sara,0500000003,Dammam,Information Systems,0002,None
+Student,S004,Khalid,0500000004,Riyadh,Software Engineering,0002,None
+Student,S005,Nora,0500000005,Khobar,Computer Science,0003,None
+-Advisor-
+Role, Id, Name, Phone, Address, Assigned Students Ids
+Advisor,0001,Dr Ahmed,0500000101,PSU,S001|S002
+Advisor,0002,Dr Sarah,0500000102,PSU,S003|S004
+Advisor,0003,Dr Faisal,0500000103,PSU,S005
+-Admin-
+Role, Id, Name, Phone, Address
+Admin,AD001,Fhad9900,0500000999,PSU
